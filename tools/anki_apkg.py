@@ -149,7 +149,8 @@ def build(path, reward, chance):
             note = genanki.Note(model=mc, fields=[c['question'], ' || '.join(c['choices']), c['answer'], c['explanation']],
                                 tags=c['tags'], guid=genanki.guid_for(name, c['question']), due=i)
         else:
-            note = genanki.Note(model=BASIC, fields=[c['front'], c['back']], tags=c['tags'], guid=genanki.guid_for(name, c['front']), due=i)
+            # guidKey: a card's first front text, so a reworded card updates in place (keeping its reviews)
+            note = genanki.Note(model=BASIC, fields=[c['front'], c['back']], tags=c['tags'], guid=genanki.guid_for(name, c.get('guidKey', c['front'])), due=i)
         deck.add_note(note)  # due: the position in the new-card queue, in file order
     pkg = genanki.Package(deck)
     if reward:

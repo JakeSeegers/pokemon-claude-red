@@ -6,7 +6,7 @@ Study decks built from this game's study data. The plan for all 20 decks is in [
 
 | File | Deck | Cards |
 |---|---|---|
-| `deck01-the-map.json` → `.apkg` | 01 The map: the 21 chapters, and where commonly misplaced disorders live | 65 (44 multiple choice, 21 recall) |
+| `deck01-the-map.json` → `.apkg` | 01 The map: the 21 chapters, and where commonly misplaced disorders live | 65 (44 multiple choice, 21 recall: name any two disorders of a chapter) |
 
 ## Two kinds of card
 

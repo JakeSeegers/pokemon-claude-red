@@ -3,8 +3,9 @@
  "cards": [
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Neurodevelopmental Disorders</b>?",
-   "back": "Intellectual Developmental Disorder<br>Communication Disorders (Language Disorder; Speech Sound Disorder; Childhood-Onset Fluency Disorder; Social (Pragmatic) Communication Disorder)<br>Autism Spectrum Disorder<br>Attention-Deficit/Hyperactivity Disorder<br>Specific Learning Disorder<br>Tic Disorders (Tourette's Disorder; Persistent Motor or Vocal Tic Disorder; Provisional Tic Disorder)<br>Developmental Coordination Disorder<br>Global Developmental Delay<br>Stereotypic Movement Disorder",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Neurodevelopmental Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Intellectual Developmental Disorder<br>Communication Disorders (Language Disorder; Speech Sound Disorder; Childhood-Onset Fluency Disorder; Social (Pragmatic) Communication Disorder)<br>Autism Spectrum Disorder<br>Attention-Deficit/Hyperactivity Disorder<br>Specific Learning Disorder<br>Tic Disorders (Tourette's Disorder; Persistent Motor or Vocal Tic Disorder; Provisional Tic Disorder)<br>Developmental Coordination Disorder<br>Global Developmental Delay<br>Stereotypic Movement Disorder",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Neurodevelopmental Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Neurodevelopmental_Disorders",
@@ -87,8 +88,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Schizophrenia Spectrum and Other Psychotic Disorders</b>?",
-   "back": "Schizophrenia or Schizophreniform Disorder (Schizophrenia; Schizophreniform Disorder)<br>Schizoaffective Disorder<br>Delusional Disorder<br>Brief Psychotic Disorder<br>Unspecified Catatonia<br>Psychotic Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Psychotic Disorder; Psychotic Disorder Due to Another Medical Condition)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Schizophrenia Spectrum and Other Psychotic Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Schizophrenia or Schizophreniform Disorder (Schizophrenia; Schizophreniform Disorder)<br>Schizoaffective Disorder<br>Delusional Disorder<br>Brief Psychotic Disorder<br>Unspecified Catatonia<br>Psychotic Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Psychotic Disorder; Psychotic Disorder Due to Another Medical Condition)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Schizophrenia Spectrum and Other Psychotic Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Schizophrenia_Spectrum_and_Other_Psychotic_Disorders",
@@ -117,8 +119,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Bipolar and Related Disorders</b>?",
-   "back": "Bipolar I Disorder<br>Bipolar II Disorder<br>Cyclothymic Disorder<br>Bipolar Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Bipolar and Related Disorder; Bipolar and Related Disorder Due to Another Medical Condition)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Bipolar and Related Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Bipolar I Disorder<br>Bipolar II Disorder<br>Cyclothymic Disorder<br>Bipolar Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Bipolar and Related Disorder; Bipolar and Related Disorder Due to Another Medical Condition)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Bipolar and Related Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Bipolar_and_Related_Disorders",
@@ -165,8 +168,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Depressive Disorders</b>?",
-   "back": "Major Depressive Disorder<br>Persistent Depressive Disorder<br>Premenstrual Dysphoric Disorder<br>Disruptive Mood Dysregulation Disorder<br>Depressive Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Depressive Disorder; Depressive Disorder Due to Another Medical Condition)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Depressive Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Major Depressive Disorder<br>Persistent Depressive Disorder<br>Premenstrual Dysphoric Disorder<br>Disruptive Mood Dysregulation Disorder<br>Depressive Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Depressive Disorder; Depressive Disorder Due to Another Medical Condition)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Depressive Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Depressive_Disorders",
@@ -231,8 +235,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Anxiety Disorders</b>?",
-   "back": "Separation Anxiety Disorder<br>Selective Mutism<br>Specific Phobia<br>Social Anxiety Disorder<br>Panic Disorder<br>Agoraphobia<br>Generalized Anxiety Disorder<br>Anxiety Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Anxiety Disorder; Anxiety Disorder Due to Another Medical Condition)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Anxiety Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Separation Anxiety Disorder<br>Selective Mutism<br>Specific Phobia<br>Social Anxiety Disorder<br>Panic Disorder<br>Agoraphobia<br>Generalized Anxiety Disorder<br>Anxiety Disorder Induced by a Substance or Medical Condition (Substance/Medication-Induced Anxiety Disorder; Anxiety Disorder Due to Another Medical Condition)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Anxiety Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Anxiety_Disorders",
@@ -297,8 +302,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Obsessive-Compulsive and Related Disorders</b>?",
-   "back": "Obsessive-Compulsive Disorder<br>Body Dysmorphic Disorder<br>Hoarding Disorder<br>Trichotillomania (Hair-Pulling Disorder)<br>Excoriation (Skin-Picking) Disorder<br>Obsessive-Compulsive Symptoms Induced by a Substance or Medical Condition (Substance/Medication-Induced Obsessive-Compulsive and Related Disorder; Obsessive-Compulsive and Related Disorder Due to Another Medical Condition)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Obsessive-Compulsive and Related Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Obsessive-Compulsive Disorder<br>Body Dysmorphic Disorder<br>Hoarding Disorder<br>Trichotillomania (Hair-Pulling Disorder)<br>Excoriation (Skin-Picking) Disorder<br>Obsessive-Compulsive Symptoms Induced by a Substance or Medical Condition (Substance/Medication-Induced Obsessive-Compulsive and Related Disorder; Obsessive-Compulsive and Related Disorder Due to Another Medical Condition)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Obsessive-Compulsive and Related Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Obsessive_Compulsive_and_Related_Disorders",
@@ -399,8 +405,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Trauma- and Stressor-Related Disorders</b>?",
-   "back": "PTSD or Acute Stress Disorder (PTSD; Acute Stress Disorder)<br>Adjustment Disorder<br>Prolonged Grief Disorder<br>Reactive Attachment Disorder<br>Disinhibited Social Engagement Disorder",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Trauma- and Stressor-Related Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>PTSD or Acute Stress Disorder (PTSD; Acute Stress Disorder)<br>Adjustment Disorder<br>Prolonged Grief Disorder<br>Reactive Attachment Disorder<br>Disinhibited Social Engagement Disorder",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Trauma- and Stressor-Related Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Trauma_and_Stressor_Related_Disorders",
@@ -502,8 +509,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Dissociative Disorders</b>?",
-   "back": "Dissociative Amnesia<br>Depersonalization/Derealization Disorder<br>Dissociative Identity Disorder",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Dissociative Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Dissociative Amnesia<br>Depersonalization/Derealization Disorder<br>Dissociative Identity Disorder",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Dissociative Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Dissociative_Disorders",
@@ -532,8 +540,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Somatic Symptom and Related Disorders</b>?",
-   "back": "Somatic Symptom Disorder<br>Illness Anxiety Disorder<br>Functional Neurological Symptom Disorder (Conversion Disorder)<br>Psychological Factors Affecting Other Medical Conditions<br>Factitious Disorder (Factitious Disorder Imposed on Self; Factitious Disorder Imposed on Another)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Somatic Symptom and Related Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Somatic Symptom Disorder<br>Illness Anxiety Disorder<br>Functional Neurological Symptom Disorder (Conversion Disorder)<br>Psychological Factors Affecting Other Medical Conditions<br>Factitious Disorder (Factitious Disorder Imposed on Self; Factitious Disorder Imposed on Another)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Somatic Symptom and Related Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Somatic_Symptom_and_Related_Disorders",
@@ -597,8 +606,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Feeding and Eating Disorders</b>?",
-   "back": "Avoidant/Restrictive Food Intake Disorder<br>Anorexia Nervosa<br>Bulimia Nervosa<br>Binge-Eating Disorder<br>Pica<br>Rumination Disorder",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Feeding and Eating Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Avoidant/Restrictive Food Intake Disorder<br>Anorexia Nervosa<br>Bulimia Nervosa<br>Binge-Eating Disorder<br>Pica<br>Rumination Disorder",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Feeding and Eating Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Feeding_and_Eating_Disorders",
@@ -664,8 +674,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Sleep-Wake Disorders</b>?",
-   "back": "Insomnia Disorder<br>Hypersomnolence Disorder<br>Narcolepsy<br>Breathing-Related Sleep Disorders (Obstructive Sleep Apnea Hypopnea; Central Sleep Apnea; Sleep-Related Hypoventilation)<br>Circadian Rhythm Sleep-Wake Disorders (Circadian Rhythm Disorder, Delayed Sleep Phase Type; Circadian Rhythm Disorder, Advanced Sleep Phase Type; Circadian Rhythm Disorder, Irregular Sleep-Wake Type; Circadian Rhythm Disorder, Non-24-Hour Type; Circadian Rhythm Disorder, Shift Work Type)<br>NREM Sleep Arousal Disorders (NREM Sleep Arousal Disorder, Sleepwalking Type; NREM Sleep Arousal Disorder, Sleep Terror Type)<br>Nightmare Disorder<br>REM Sleep Behavior Disorder<br>Restless Legs Syndrome",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Sleep-Wake Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Insomnia Disorder<br>Hypersomnolence Disorder<br>Narcolepsy<br>Breathing-Related Sleep Disorders (Obstructive Sleep Apnea Hypopnea; Central Sleep Apnea; Sleep-Related Hypoventilation)<br>Circadian Rhythm Sleep-Wake Disorders (Circadian Rhythm Disorder, Delayed Sleep Phase Type; Circadian Rhythm Disorder, Advanced Sleep Phase Type; Circadian Rhythm Disorder, Irregular Sleep-Wake Type; Circadian Rhythm Disorder, Non-24-Hour Type; Circadian Rhythm Disorder, Shift Work Type)<br>NREM Sleep Arousal Disorders (NREM Sleep Arousal Disorder, Sleepwalking Type; NREM Sleep Arousal Disorder, Sleep Terror Type)<br>Nightmare Disorder<br>REM Sleep Behavior Disorder<br>Restless Legs Syndrome",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Sleep-Wake Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Sleep_Wake_Disorders",
@@ -733,8 +744,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Sexual Dysfunctions</b>?",
-   "back": "Sexual Dysfunctions (Delayed Ejaculation; Erectile Disorder; Female Orgasmic Disorder; Female Sexual Interest/Arousal Disorder; Genito-Pelvic Pain/Penetration Disorder; Male Hypoactive Sexual Desire Disorder; Premature (Early) Ejaculation)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Sexual Dysfunctions</b>",
+   "back": "<i>Good if you named two of these:</i><br>Sexual Dysfunctions (Delayed Ejaculation; Erectile Disorder; Female Orgasmic Disorder; Female Sexual Interest/Arousal Disorder; Genito-Pelvic Pain/Penetration Disorder; Male Hypoactive Sexual Desire Disorder; Premature (Early) Ejaculation)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Sexual Dysfunctions</b>?",
    "tags": [
     "deck01",
     "chapter::Sexual_Dysfunctions",
@@ -745,8 +757,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Gender Dysphoria</b>?",
-   "back": "Gender Dysphoria",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Gender Dysphoria</b>",
+   "back": "<i>Good if you named two of these:</i><br>Gender Dysphoria",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Gender Dysphoria</b>?",
    "tags": [
     "deck01",
     "chapter::Gender_Dysphoria",
@@ -774,8 +787,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Disruptive, Impulse-Control, and Conduct Disorders</b>?",
-   "back": "Oppositional Defiant Disorder<br>Intermittent Explosive Disorder<br>Conduct Disorder<br>Pyromania<br>Kleptomania",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Disruptive, Impulse-Control, and Conduct Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Oppositional Defiant Disorder<br>Intermittent Explosive Disorder<br>Conduct Disorder<br>Pyromania<br>Kleptomania",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Disruptive, Impulse-Control, and Conduct Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Disruptive_Impulse_Control_and_Conduct_Disorders",
@@ -842,8 +856,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Substance-Related and Addictive Disorders</b>?",
-   "back": "Substance Use Disorders<br>Gambling Disorder<br>Substance Intoxication (Alcohol Intoxication; Cannabis Intoxication; Opioid Intoxication; Stimulant Intoxication; Sedative, Hypnotic, or Anxiolytic Intoxication; Caffeine Intoxication; Phencyclidine Intoxication; Other Hallucinogen Intoxication; Inhalant Intoxication)<br>Substance Withdrawal (Alcohol Withdrawal; Cannabis Withdrawal; Opioid Withdrawal; Stimulant Withdrawal; Sedative, Hypnotic, or Anxiolytic Withdrawal; Tobacco Withdrawal; Caffeine Withdrawal)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Substance-Related and Addictive Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Substance Use Disorders<br>Gambling Disorder<br>Substance Intoxication (Alcohol Intoxication; Cannabis Intoxication; Opioid Intoxication; Stimulant Intoxication; Sedative, Hypnotic, or Anxiolytic Intoxication; Caffeine Intoxication; Phencyclidine Intoxication; Other Hallucinogen Intoxication; Inhalant Intoxication)<br>Substance Withdrawal (Alcohol Withdrawal; Cannabis Withdrawal; Opioid Withdrawal; Stimulant Withdrawal; Sedative, Hypnotic, or Anxiolytic Withdrawal; Tobacco Withdrawal; Caffeine Withdrawal)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Substance-Related and Addictive Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Substance_Related_and_Addictive_Disorders",
@@ -872,8 +887,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Neurocognitive Disorders</b>?",
-   "back": "Delirium<br>Major or Mild Neurocognitive Disorder (Major Neurocognitive Disorder; Mild Neurocognitive Disorder)<br>Neurocognitive Disorder Etiological Subtypes (Neurocognitive Disorder Due to Alzheimer's Disease; Frontotemporal Neurocognitive Disorder; Neurocognitive Disorder With Lewy Bodies; Vascular Neurocognitive Disorder; Neurocognitive Disorder Due to Traumatic Brain Injury; Substance/Medication-Induced Neurocognitive Disorder; Neurocognitive Disorder Due to Parkinson's Disease; Neurocognitive Disorder Due to Huntington's Disease; Neurocognitive Disorder Due to Prion Disease; Neurocognitive Disorder Due to HIV Infection)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Neurocognitive Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Delirium<br>Major or Mild Neurocognitive Disorder (Major Neurocognitive Disorder; Mild Neurocognitive Disorder)<br>Neurocognitive Disorder Etiological Subtypes (Neurocognitive Disorder Due to Alzheimer's Disease; Frontotemporal Neurocognitive Disorder; Neurocognitive Disorder With Lewy Bodies; Vascular Neurocognitive Disorder; Neurocognitive Disorder Due to Traumatic Brain Injury; Substance/Medication-Induced Neurocognitive Disorder; Neurocognitive Disorder Due to Parkinson's Disease; Neurocognitive Disorder Due to Huntington's Disease; Neurocognitive Disorder Due to Prion Disease; Neurocognitive Disorder Due to HIV Infection)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Neurocognitive Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Neurocognitive_Disorders",
@@ -902,8 +918,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Personality Disorders</b>?",
-   "back": "Paranoid Personality Disorder<br>Schizoid Personality Disorder<br>Schizotypal Personality Disorder<br>Antisocial Personality Disorder<br>Borderline Personality Disorder<br>Histrionic Personality Disorder<br>Narcissistic Personality Disorder<br>Avoidant Personality Disorder<br>Dependent Personality Disorder<br>Obsessive-Compulsive Personality Disorder<br>Personality Change Due to Another Medical Condition",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Personality Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Paranoid Personality Disorder<br>Schizoid Personality Disorder<br>Schizotypal Personality Disorder<br>Antisocial Personality Disorder<br>Borderline Personality Disorder<br>Histrionic Personality Disorder<br>Narcissistic Personality Disorder<br>Avoidant Personality Disorder<br>Dependent Personality Disorder<br>Obsessive-Compulsive Personality Disorder<br>Personality Change Due to Another Medical Condition",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Personality Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Personality_Disorders",
@@ -949,8 +966,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Paraphilic Disorders</b>?",
-   "back": "Paraphilic Disorders (Voyeuristic Disorder; Exhibitionistic Disorder; Frotteuristic Disorder; Sexual Sadism Disorder; Sexual Masochism Disorder; Fetishistic Disorder; Transvestic Disorder)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Paraphilic Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Paraphilic Disorders (Voyeuristic Disorder; Exhibitionistic Disorder; Frotteuristic Disorder; Sexual Sadism Disorder; Sexual Masochism Disorder; Fetishistic Disorder; Transvestic Disorder)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Paraphilic Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Paraphilic_Disorders",
@@ -961,8 +979,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Elimination Disorders</b>?",
-   "back": "Enuresis<br>Encopresis",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Elimination Disorders</b>",
+   "back": "<i>Good if you named two of these:</i><br>Enuresis<br>Encopresis",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Elimination Disorders</b>?",
    "tags": [
     "deck01",
     "chapter::Elimination_Disorders",
@@ -992,8 +1011,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Medication-Induced Movement Disorders and Other Adverse Effects of Medication</b>?",
-   "back": "Medication-Induced Movement Disorders (Neuroleptic Malignant Syndrome; Medication-Induced Acute Dystonia; Medication-Induced Acute Akathisia; Tardive Dyskinesia; Medication-Induced Parkinsonism; Antidepressant Discontinuation Syndrome)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Medication-Induced Movement Disorders and Other Adverse Effects of Medication</b>",
+   "back": "<i>Good if you named two of these:</i><br>Medication-Induced Movement Disorders (Neuroleptic Malignant Syndrome; Medication-Induced Acute Dystonia; Medication-Induced Acute Akathisia; Tardive Dyskinesia; Medication-Induced Parkinsonism; Antidepressant Discontinuation Syndrome)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Medication-Induced Movement Disorders and Other Adverse Effects of Medication</b>?",
    "tags": [
     "deck01",
     "chapter::Medication_Induced_Movement_Disorders_and_Other_Adverse_Effects_of_Medication",
@@ -1023,8 +1043,9 @@
   },
   {
    "kind": "basic",
-   "front": "Which disorders are in the DSM-5-TR chapter<br><b>Other Conditions That May Be a Focus of Clinical Attention</b>?",
-   "back": "Conditions That Are Not Mental Disorders (Malingering; Uncomplicated Bereavement)",
+   "front": "Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>Other Conditions That May Be a Focus of Clinical Attention</b>",
+   "back": "<i>Good if you named two of these:</i><br>Conditions That Are Not Mental Disorders (Malingering; Uncomplicated Bereavement)",
+   "guidKey": "Which disorders are in the DSM-5-TR chapter<br><b>Other Conditions That May Be a Focus of Clinical Attention</b>?",
    "tags": [
     "deck01",
     "chapter::Other_Conditions_That_May_Be_a_Focus_of_Clinical_Attention",

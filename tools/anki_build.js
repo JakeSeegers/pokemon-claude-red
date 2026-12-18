@@ -127,7 +127,11 @@ function deck01() {
   for (const ch of CH_ORDER) {
     const tables = TABLES.filter(t => t.group === ch);
     const list = tables.map(t => t.members && t.members.length > 1 ? t.name + ' (' + namesOf(t).join('; ') + ')' : t.name);
-    cards.push({ kind: 'basic', front: 'Which disorders are in the DSM-5-TR chapter<br><b>' + ch + '</b>?', back: list.join('<br>'),
+    // recall, but small: any two of the chapter's disorders (the whole list was too much for one card). guidKey keeps
+    // the first version's identity, so re-importing updates these cards and keeps their review history.
+    cards.push({ kind: 'basic', front: 'Name <b>any two</b> disorders in the DSM-5-TR chapter<br><b>' + ch + '</b>',
+      back: '<i>Good if you named two of these:</i><br>' + list.join('<br>'),
+      guidKey: 'Which disorders are in the DSM-5-TR chapter<br><b>' + ch + '</b>?',
       tags: ['deck01', 'chapter::' + tag(ch), 'type::chapter_contents', 'source::game'].concat(tables.some(t => t.draft) ? ['draft'] : [], tables.some(t => t.adult) ? ['adult'] : []) });
     for (const [name, why] of PLACEMENT) {
       const c = chapterOf(name);
