@@ -2,8 +2,9 @@
 // Builds the Anki study decks in study/anki/ from the game's study data (see study/anki/OUTLINE.md).
 // Usage: node tools/anki_build.js            (all decks that exist so far)
 //
-// Output: one tab-separated text file per deck, with Anki's file headers, so File > Import needs no settings.
-// Columns: Front, Back, Tags. Every card is tagged with its deck, chapter, card type and source.
+// Output: one JSON file per deck (study/anki/deckNN-*.json), which tools/anki_apkg.py packages for Anki. Two kinds of
+// card: { kind: 'basic', front, back, tags } (recall) and { kind: 'mc', question, choices, answer, explanation, tags }
+// (multiple choice: a right first pick can show the reward image). Cards stay in this order in Anki.
 'use strict';
 const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..'), OUT = path.join(ROOT, 'study', 'anki');
@@ -26,15 +27,20 @@ const draftOf = name => { const t = TABLES.find(x => namesOf(x).includes(name) |
 const CHAPTERS = [...new Set(TABLES.map(t => t.group))];
 
 // ---------------- writing a deck ----------------
-const esc = s => String(s).replace(/\t/g, ' ').replace(/\r?\n/g, '<br>');
 const tag = s => String(s).replace(/[^A-Za-z0-9]+/g, '_').replace(/^_|_$/g, '');
 function writeDeck(file, deckName, cards) {
-  const head = ['#separator:tab', '#html:true', '#notetype:Basic', '#deck:' + deckName, '#columns:Front\tBack\tTags', '#tags column:3'];
-  const rows = cards.map(c => [esc(c.front), esc(c.back), c.tags.join(' ')].join('\t'));
+  for (const c of cards) {
+    if (c.kind !== 'mc') continue;
+    if (c.choices.length !== 4 || new Set(c.choices).size !== 4 || !c.choices.includes(c.answer)) throw new Error(file + ': bad choices for ' + c.question);
+    if (c.choices.some(x => x.includes('||'))) throw new Error(file + ': "||" in a choice');
+  }
   fs.mkdirSync(OUT, { recursive: true });
-  fs.writeFileSync(path.join(OUT, file), head.concat(rows).join('\n') + '\n');
+  fs.writeFileSync(path.join(OUT, file), JSON.stringify({ deck: deckName, cards }, null, 1) + '\n');
   return cards.length;
 }
+// chapters in DSM order (by the chapter number in the table ids)
+const chapterNo = ch => Math.min(...TABLES.filter(t => t.group === ch).map(t => +String(t.id).split('.')[1]));
+const CH_ORDER = CHAPTERS.slice().sort((a, b) => chapterNo(a) - chapterNo(b));
 
 // ---------------- Deck 1: The map ----------------
 // (a) For each chapter: what it contains (from the game's tables).
@@ -86,23 +92,56 @@ const PLACEMENT = [
   ['Tardive Dyskinesia', 'Listed with medication-induced movement disorders: an adverse effect, not a mental disorder.'],
   ['Malingering', 'Listed with other conditions that may be a focus of clinical attention: not a mental disorder.'],
 ];
+// Wrong answers for the multiple-choice placement cards: for each chapter, the chapters it is most often confused with
+// (in order of how tempting they are). A few cards get their own list: a disorder listed in two chapters must never have
+// its second chapter as a "wrong" answer.
+const CH = {
+  A: 'Anxiety Disorders', T: 'Trauma- and Stressor-Related Disorders', O: 'Obsessive-Compulsive and Related Disorders',
+  D: 'Depressive Disorders', B: 'Bipolar and Related Disorders', X: 'Dissociative Disorders', S: 'Somatic Symptom and Related Disorders',
+  N: 'Neurodevelopmental Disorders', I: 'Disruptive, Impulse-Control, and Conduct Disorders', U: 'Substance-Related and Addictive Disorders',
+  P: 'Personality Disorders', Z: 'Schizophrenia Spectrum and Other Psychotic Disorders', F: 'Feeding and Eating Disorders',
+  E: 'Elimination Disorders', W: 'Sleep-Wake Disorders', C: 'Neurocognitive Disorders', G: 'Gender Dysphoria',
+  M: 'Medication-Induced Movement Disorders and Other Adverse Effects of Medication', K: 'Other Conditions That May Be a Focus of Clinical Attention',
+};
+const CONFUSED = { T: 'AOXD', O: 'AIPS', A: 'TOSD', D: 'BIAT', B: 'DZPN', I: 'PNUO', U: 'IKCP', P: 'IZAO', Z: 'PBCX', N: 'IAEZ',
+  F: 'OSEN', E: 'NFSW', C: 'ZMDW', S: 'AXKF', X: 'TZSA', W: 'CAND', G: 'SPND', M: 'CZOU', K: 'SPIU' };
+const OWN_WRONG = {
+  'Antisocial Personality Disorder': 'UZK', 'Schizotypal Personality Disorder': 'IAX', 'Body Dysmorphic Disorder': 'SFA',
+  'Separation Anxiety Disorder': 'NTD', 'Selective Mutism': 'NTO', "Tourette's Disorder": 'OIM', 'Restless Legs Syndrome': 'MCN',
+  'Nightmare Disorder': 'TAX', 'Factitious Disorder Imposed on Self': 'KPX', 'Reactive Attachment Disorder': 'NAP',
+  'Prolonged Grief Disorder': 'DAK', 'Adjustment Disorder': 'DAK', 'Acute Stress Disorder': 'AXO', 'Kleptomania': 'OUP',
+  'Avoidant/Restrictive Food Intake Disorder': 'ANO', 'Cyclothymic Disorder': 'DPZ', 'Gender Dysphoria': 'SPN',
+};
+const code = ch => Object.keys(CH).find(k => CH[k] === ch);
+function wrongChapters(name, ch) {
+  const list = (OWN_WRONG[name] || CONFUSED[code(ch)]).split('').map(k => CH[k]).filter(x => x !== ch);
+  if (list.length < 3 || list.some(x => !CHAPTERS.includes(x))) throw new Error('Deck 1: bad wrong answers for ' + name);
+  return list.slice(0, 3);
+}
+const short = ch => ch.replace(/ Disorders and Other Adverse Effects of Medication/, ' Disorders (medication effects)').replace(/ That May Be a Focus of Clinical Attention/, ' (a focus of clinical attention)');
+
+// Deck 1, chapter by chapter in DSM order: first a recall card (what the chapter holds), then that chapter's
+// multiple-choice placement cards. So reward chances turn up from the first few minutes, not after 21 recall cards.
 function deck01() {
   const cards = [];
-  for (const ch of CHAPTERS) {
+  for (const ch of CH_ORDER) {
     const tables = TABLES.filter(t => t.group === ch);
     const list = tables.map(t => t.members && t.members.length > 1 ? t.name + ' (' + namesOf(t).join('; ') + ')' : t.name);
-    const adult = tables.some(t => t.adult);
-    cards.push({ front: 'Which disorders are in the DSM-5-TR chapter<br><b>' + ch + '</b>?', back: list.join('<br>'),
-      tags: ['deck01', 'chapter::' + tag(ch), 'type::chapter_contents', 'source::game'].concat(tables.some(t => t.draft) ? ['draft'] : [], adult ? ['adult'] : []) });
+    cards.push({ kind: 'basic', front: 'Which disorders are in the DSM-5-TR chapter<br><b>' + ch + '</b>?', back: list.join('<br>'),
+      tags: ['deck01', 'chapter::' + tag(ch), 'type::chapter_contents', 'source::game'].concat(tables.some(t => t.draft) ? ['draft'] : [], tables.some(t => t.adult) ? ['adult'] : []) });
+    for (const [name, why] of PLACEMENT) {
+      const c = chapterOf(name);
+      if (!c) throw new Error('Deck 1: "' + name + '" is not in the game data');
+      if (c !== ch) continue;
+      cards.push({ kind: 'mc', question: 'Which DSM-5-TR chapter is <b>' + name + '</b> in?',
+        choices: [ch].concat(wrongChapters(name, ch)).map(short), answer: short(ch), explanation: why,
+        tags: ['deck01', 'chapter::' + tag(ch), 'type::placement', 'source::game'].concat(draftOf(name) ? ['draft'] : []) });
+    }
   }
-  for (const [name, why] of PLACEMENT) {
-    const ch = chapterOf(name);
-    if (!ch) throw new Error('Deck 1: "' + name + '" is not in the game data');
-    cards.push({ front: 'Which DSM-5-TR chapter is <b>' + name + '</b> in?', back: '<b>' + ch + '</b><br>' + why,
-      tags: ['deck01', 'chapter::' + tag(ch), 'type::placement', 'source::game'].concat(draftOf(name) ? ['draft'] : []) });
-  }
-  return writeDeck('deck01-the-map.txt', 'DSM-5-TR Differentials::01 The map', cards);
+  const placed = cards.filter(c => c.kind === 'mc').length;
+  if (placed !== PLACEMENT.length) throw new Error('Deck 1: ' + (PLACEMENT.length - placed) + ' placement cards lost');
+  return writeDeck('deck01-the-map.json', 'DSM-5-TR Differentials::01 The map', cards);
 }
 
-const built = { 'deck01-the-map.txt': deck01() };
+const built = { 'deck01-the-map.json': deck01() };
 for (const [f, n] of Object.entries(built)) console.log(f + ': ' + n + ' cards');
