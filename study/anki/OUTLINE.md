@@ -19,7 +19,7 @@ so a fact you learn as a number in deck 3 comes back as a deciding clue in deck 
 | # | Deck | What you learn | Builds on | Cards (about) |
 |---|---|---|---|---|
 | 1 | **The map** | The 21 chapters, what each holds, and where commonly misplaced disorders live (PTSD is not anxiety; DMDD is depressive; gambling sits with substances) | none | 64 |
-| 2 | **Core pictures I** | The core features of the 25 most common disorders (MDD, GAD, panic, PTSD, OCD, ADHD, schizophrenia, bipolar I/II, anorexia, insomnia, alcohol use...) | 1 | 25 |
+| 2 | **Core pictures I** | The core features of the 25 most common disorders (MDD, GAD, panic, PTSD, OCD, ADHD, schizophrenia, bipolar I/II, anorexia, insomnia, alcohol use...): a picture of a person to name, then one core feature to recall | 1 | 50 |
 | 3 | **The big numbers** | Thresholds and durations of the same 25: 5 of 9 for 2 weeks, 3 of 6 for 6 months, 1 week for mania, 4 days for hypomania, 6 months for schizophrenia | 2 | 35 |
 | 4 | **Screening scales I** | PHQ-9, GAD-7, PCL-5, AUDIT, DAST-10, ISI, WHO-5: what each measures, its range and cut-offs (synthmind) | 2, 3 | 30 |
 

@@ -1,0 +1,730 @@
+{
+ "deck": "DSM-5-TR Differentials::02 Core pictures",
+ "cards": [
+  {
+   "kind": "mc",
+   "question": "For the last 3 weeks: low mood nearly every day, no pleasure in his hobbies, poor sleep, tired, guilty, and he can't concentrate.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Major Depressive Disorder",
+    "Persistent Depressive Disorder",
+    "Adjustment Disorder",
+    "Bipolar II Disorder"
+   ],
+   "answer": "Major Depressive Disorder",
+   "explanation": "5 or more of 9 symptoms, including low mood or loss of interest, for 2 weeks or more.<br><br><i>Core:</i> 2 weeks or more of depressed mood or loss of interest, with five or more symptoms in total.",
+   "tags": [
+    "deck02",
+    "chapter::Depressive_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "She has felt low most days for years, as long as she can remember: low energy and low self-esteem, never a good stretch longer than a few weeks.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Persistent Depressive Disorder",
+    "Major Depressive Disorder",
+    "Cyclothymic Disorder",
+    "Adjustment Disorder"
+   ],
+   "answer": "Persistent Depressive Disorder",
+   "explanation": "Low mood more days than not for 2 years or more (1 year in youth): chronic, not a 2-week episode.<br><br><i>Core:</i> Depressed mood more days than not for 2 years or more (1 year in youth), with two or more other symptoms.",
+   "tags": [
+    "deck02",
+    "chapter::Depressive_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For 10 days he has slept 2 hours a night and felt great, talked nonstop, made grand plans and spent all his savings.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Bipolar I Disorder",
+    "Bipolar II Disorder",
+    "Cyclothymic Disorder",
+    "Attention-Deficit/Hyperactivity Disorder"
+   ],
+   "answer": "Bipolar I Disorder",
+   "explanation": "A manic episode: 1 week or more (or any length with hospitalization), with marked impairment.<br><br><i>Core:</i> At least one Manic Episode (1 week or more, or any duration with hospitalization).",
+   "tags": [
+    "deck02",
+    "chapter::Bipolar_and_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Several past depressions, plus a 5-day stretch of high energy and little sleep that friends noticed, without serious trouble at work.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Bipolar II Disorder",
+    "Bipolar I Disorder",
+    "Major Depressive Disorder",
+    "Cyclothymic Disorder"
+   ],
+   "answer": "Bipolar II Disorder",
+   "explanation": "A hypomanic episode (4 days or more, no marked impairment) plus a major depressive episode, and never mania.<br><br><i>Core:</i> At least one Hypomanic Episode (4 days or more) and at least one Major Depressive Episode. Never a Manic Episode.",
+   "tags": [
+    "deck02",
+    "chapter::Bipolar_and_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Major Depressive Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>2 weeks or more of depressed mood or loss of interest, with five or more symptoms in total.<br><br>5 or more of 9 symptoms, including low mood or loss of interest, for 2 weeks or more.",
+   "tags": [
+    "deck02",
+    "chapter::Depressive_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Persistent Depressive Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Depressed mood more days than not for 2 years or more (1 year in youth), with two or more other symptoms.<br><br>Low mood more days than not for 2 years or more (1 year in youth): chronic, not a 2-week episode.",
+   "tags": [
+    "deck02",
+    "chapter::Depressive_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Bipolar I Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>At least one Manic Episode (1 week or more, or any duration with hospitalization).<br><br>A manic episode: 1 week or more (or any length with hospitalization), with marked impairment.",
+   "tags": [
+    "deck02",
+    "chapter::Bipolar_and_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Bipolar II Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>At least one Hypomanic Episode (4 days or more) and at least one Major Depressive Episode. Never a Manic Episode.<br><br>A hypomanic episode (4 days or more, no marked impairment) plus a major depressive episode, and never mania.",
+   "tags": [
+    "deck02",
+    "chapter::Bipolar_and_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For over a year she has worried most days about money, health, family and work. She can't switch it off: tense, tired, poor sleep.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Generalized Anxiety Disorder",
+    "Panic Disorder",
+    "Illness Anxiety Disorder",
+    "Adjustment Disorder"
+   ],
+   "answer": "Generalized Anxiety Disorder",
+   "explanation": "Hard-to-control worry about many things, 6 months or more, with 3 or more body or mind symptoms.<br><br><i>Core:</i> Excessive, hard-to-control worry about many matters, 6 months or more, with three or more of restlessness, fatigue, poor concentration, irritability, muscle tension, and sleep problems.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Several sudden surges of pounding heart and fear of dying, out of the blue. For a month he has dreaded the next one.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Panic Disorder",
+    "Generalized Anxiety Disorder",
+    "Agoraphobia",
+    "Illness Anxiety Disorder"
+   ],
+   "answer": "Panic Disorder",
+   "explanation": "Unexpected panic attacks, then 1 month or more of worry about them or a change in behavior.<br><br><i>Core:</i> Recurrent unexpected panic attacks, then 1 month or more of worry or change in behavior.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "She avoids buses, crowds and shops and won't leave home alone, afraid she couldn't get out or get help if something happened.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Agoraphobia",
+    "Social Anxiety Disorder",
+    "Panic Disorder",
+    "Specific Phobia"
+   ],
+   "answer": "Agoraphobia",
+   "explanation": "Fear in 2 or more of 5 situations because escape or help would be hard, 6 months or more.<br><br><i>Core:</i> Fear in two or more of five situations (public transport, open spaces, enclosed places, crowds or lines, outside home alone), because escape or help is difficult. 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "He dreads speaking in class, eating in front of others and meeting new people, sure he will be judged or embarrassed. It has gone on for 2 years.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Social Anxiety Disorder",
+    "Agoraphobia",
+    "Generalized Anxiety Disorder",
+    "Avoidant Personality Disorder"
+   ],
+   "answer": "Social Anxiety Disorder",
+   "explanation": "Fear of scrutiny in social situations, 6 months or more.<br><br><i>Core:</i> Marked fear of scrutiny in social situations, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For years she has been terrified of dogs: she crosses the street when one appears, though the danger is small.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Specific Phobia",
+    "Agoraphobia",
+    "PTSD",
+    "Social Anxiety Disorder"
+   ],
+   "answer": "Specific Phobia",
+   "explanation": "Marked fear of one object or situation, out of proportion, 6 months or more.<br><br><i>Core:</i> Marked fear of a specific object or situation, 6 months or more. Subtypes: Animal, Natural Environment, Blood-Injection-Injury, Situational, Other.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "A 7-year-old cries every school morning, fears something bad will happen to his mother, and gets stomachaches on school days.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Separation Anxiety Disorder",
+    "Social Anxiety Disorder",
+    "Generalized Anxiety Disorder",
+    "Adjustment Disorder"
+   ],
+   "answer": "Separation Anxiety Disorder",
+   "explanation": "Excessive fear of separation from attachment figures: 4 weeks or more in youth.<br><br><i>Core:</i> Excessive fear about separation from attachment figures. 4 weeks or more in youth, usually 6 months or more in adults.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Generalized Anxiety Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Excessive, hard-to-control worry about many matters, 6 months or more, with three or more of restlessness, fatigue, poor concentration, irritability, muscle tension, and sleep problems.<br><br>Hard-to-control worry about many things, 6 months or more, with 3 or more body or mind symptoms.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Panic Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Recurrent unexpected panic attacks, then 1 month or more of worry or change in behavior.<br><br>Unexpected panic attacks, then 1 month or more of worry about them or a change in behavior.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Agoraphobia</b>",
+   "back": "<i>Good if you named one of these:</i><br>Fear in two or more of five situations (public transport, open spaces, enclosed places, crowds or lines, outside home alone), because escape or help is difficult. 6 months or more.<br><br>Fear in 2 or more of 5 situations because escape or help would be hard, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Social Anxiety Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Marked fear of scrutiny in social situations, 6 months or more.<br><br>Fear of scrutiny in social situations, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Specific Phobia</b>",
+   "back": "<i>Good if you named one of these:</i><br>Marked fear of a specific object or situation, 6 months or more. Subtypes: Animal, Natural Environment, Blood-Injection-Injury, Situational, Other.<br><br>Marked fear of one object or situation, out of proportion, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Separation Anxiety Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Excessive fear about separation from attachment figures. 4 weeks or more in youth, usually 6 months or more in adults.<br><br>Excessive fear of separation from attachment figures: 4 weeks or more in youth.",
+   "tags": [
+    "deck02",
+    "chapter::Anxiety_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Since a serious car crash 4 months ago: nightmares and flashbacks, avoids driving, jumpy, feels cut off from others.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "PTSD",
+    "Acute Stress Disorder",
+    "Adjustment Disorder",
+    "Specific Phobia"
+   ],
+   "answer": "PTSD",
+   "explanation": "A trauma, then intrusion, avoidance, mood and arousal changes for MORE than 1 month (acute stress disorder: 3 days to 1 month).<br><br><i>Core:</i> Exposure to actual or threatened death, serious injury, or sexual violence. Then intrusion, avoidance, negative changes in thoughts and mood, and changes in arousal.",
+   "tags": [
+    "deck02",
+    "chapter::Trauma_and_Stressor_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Since her divorce 6 weeks ago she is tearful, can't focus and has missed some work. Her sleep, appetite and interests are fine.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Adjustment Disorder",
+    "Major Depressive Disorder",
+    "PTSD",
+    "Persistent Depressive Disorder"
+   ],
+   "answer": "Adjustment Disorder",
+   "explanation": "Distress or impairment within 3 months of a stressor, when no other disorder's criteria are met.<br><br><i>Core:</i> Emotional or behavioral symptoms within 3 months of an identifiable stressor. Distress out of proportion, or impairment. Criteria for another disorder are not met. Symptoms end within 6 months after the stressor ends.",
+   "tags": [
+    "deck02",
+    "chapter::Trauma_and_Stressor_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Intrusive fears of germs; he washes his hands for 2 hours a day. He knows it is too much and hates doing it.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Obsessive-Compulsive Disorder",
+    "Generalized Anxiety Disorder",
+    "Obsessive-Compulsive Personality Disorder",
+    "Illness Anxiety Disorder"
+   ],
+   "answer": "Obsessive-Compulsive Disorder",
+   "explanation": "Obsessions and/or compulsions taking over 1 hour a day or causing impairment; they feel unwanted.<br><br><i>Core:</i> Obsessions and/or compulsions that take more than 1 hour per day or cause impairment.",
+   "tags": [
+    "deck02",
+    "chapter::Obsessive_Compulsive_and_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>PTSD</b>",
+   "back": "<i>Good if you named one of these:</i><br>Exposure to actual or threatened death, serious injury, or sexual violence. Then intrusion, avoidance, negative changes in thoughts and mood, and changes in arousal.<br><br>A trauma, then intrusion, avoidance, mood and arousal changes for MORE than 1 month (acute stress disorder: 3 days to 1 month).",
+   "tags": [
+    "deck02",
+    "chapter::Trauma_and_Stressor_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Adjustment Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Emotional or behavioral symptoms within 3 months of an identifiable stressor. Distress out of proportion, or impairment. Criteria for another disorder are not met. Symptoms end within 6 months after the stressor ends.<br><br>Distress or impairment within 3 months of a stressor, when no other disorder's criteria are met.",
+   "tags": [
+    "deck02",
+    "chapter::Trauma_and_Stressor_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Obsessive-Compulsive Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Obsessions and/or compulsions that take more than 1 hour per day or cause impairment.<br><br>Obsessions and/or compulsions taking over 1 hour a day or causing impairment; they feel unwanted.",
+   "tags": [
+    "deck02",
+    "chapter::Obsessive_Compulsive_and_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Since age 6, at home and at school: loses things, leaves tasks unfinished, blurts out answers and can't wait his turn.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Attention-Deficit/Hyperactivity Disorder",
+    "Oppositional Defiant Disorder",
+    "Autism Spectrum Disorder",
+    "Specific Learning Disorder"
+   ],
+   "answer": "Attention-Deficit/Hyperactivity Disorder",
+   "explanation": "Inattention and/or hyperactivity-impulsivity beyond age level, several symptoms before 12, in 2 or more settings.<br><br><i>Core:</i> Inattention and/or hyperactivity-impulsivity above the developmental level. Onset before age 12. Present in two or more settings.",
+   "tags": [
+    "deck02",
+    "chapter::Neurodevelopmental_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Since early childhood: little back-and-forth conversation, rare eye contact, strict routines and an intense interest in train timetables.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Autism Spectrum Disorder",
+    "Social Anxiety Disorder",
+    "Attention-Deficit/Hyperactivity Disorder",
+    "Social (Pragmatic) Communication Disorder"
+   ],
+   "answer": "Autism Spectrum Disorder",
+   "explanation": "Social communication deficits plus restricted, repetitive behavior or interests, from early development.<br><br><i>Core:</i> Social communication and interaction deficits in many settings, plus restricted, repetitive behaviors or interests. Present from early development.",
+   "tags": [
+    "deck02",
+    "chapter::Neurodevelopmental_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For 8 months: he hears voices commenting on him, believes neighbors put thoughts in his head, his speech is hard to follow, and he stopped working.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Schizophrenia",
+    "Schizophreniform Disorder",
+    "Delusional Disorder",
+    "Bipolar I Disorder"
+   ],
+   "answer": "Schizophrenia",
+   "explanation": "2 or more psychotic symptoms (one of delusions, hallucinations, disorganized speech), 6 months or more in all (schizophreniform: 1 to 6 months).<br><br><i>Core:</i> Two or more of delusions, hallucinations, disorganized speech, disorganized or catatonic behavior, and negative symptoms. At least one is one of the first three. At least 1 month of active phase.",
+   "tags": [
+    "deck02",
+    "chapter::Schizophrenia_Spectrum_and_Other_Psychotic_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For a year she has been sure her coworker is poisoning her. Otherwise she works, talks and acts normally, with no hallucinations.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Delusional Disorder",
+    "Schizophrenia",
+    "Paranoid Personality Disorder",
+    "Brief Psychotic Disorder"
+   ],
+   "answer": "Delusional Disorder",
+   "explanation": "Delusions for 1 month or more; schizophrenia's criteria never met; function mostly intact.<br><br><i>Core:</i> One or more delusions for 1 month or more. Active-phase criteria for schizophrenia are never met. Function is not markedly impaired apart from the delusion.",
+   "tags": [
+    "deck02",
+    "chapter::Schizophrenia_Spectrum_and_Other_Psychotic_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Attention-Deficit/Hyperactivity Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Inattention and/or hyperactivity-impulsivity above the developmental level. Onset before age 12. Present in two or more settings.<br><br>Inattention and/or hyperactivity-impulsivity beyond age level, several symptoms before 12, in 2 or more settings.",
+   "tags": [
+    "deck02",
+    "chapter::Neurodevelopmental_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Autism Spectrum Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Social communication and interaction deficits in many settings, plus restricted, repetitive behaviors or interests. Present from early development.<br><br>Social communication deficits plus restricted, repetitive behavior or interests, from early development.",
+   "tags": [
+    "deck02",
+    "chapter::Neurodevelopmental_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Schizophrenia</b>",
+   "back": "<i>Good if you named one of these:</i><br>Two or more of delusions, hallucinations, disorganized speech, disorganized or catatonic behavior, and negative symptoms. At least one is one of the first three. At least 1 month of active phase.<br><br>2 or more psychotic symptoms (one of delusions, hallucinations, disorganized speech), 6 months or more in all (schizophreniform: 1 to 6 months).",
+   "tags": [
+    "deck02",
+    "chapter::Schizophrenia_Spectrum_and_Other_Psychotic_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Delusional Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>One or more delusions for 1 month or more. Active-phase criteria for schizophrenia are never met. Function is not markedly impaired apart from the delusion.<br><br>Delusions for 1 month or more; schizophrenia's criteria never met; function mostly intact.",
+   "tags": [
+    "deck02",
+    "chapter::Schizophrenia_Spectrum_and_Other_Psychotic_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Very low weight after strict dieting; terrified of gaining weight; she still sees herself as fat.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Anorexia Nervosa",
+    "Bulimia Nervosa",
+    "Avoidant/Restrictive Food Intake Disorder",
+    "Major Depressive Disorder"
+   ],
+   "answer": "Anorexia Nervosa",
+   "explanation": "Restriction to low weight, fear of gaining, and a disturbed view of body shape or weight.<br><br><i>Core:</i> Restriction that leads to significantly low weight, intense fear of weight gain or behavior that prevents gain, and disturbed experience of body weight or shape.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Normal weight. Weekly binges with loss of control, then vomiting to make up for them. Her self-worth hangs on her shape.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Bulimia Nervosa",
+    "Binge-Eating Disorder",
+    "Anorexia Nervosa",
+    "Borderline Personality Disorder"
+   ],
+   "answer": "Bulimia Nervosa",
+   "explanation": "Binges plus compensation (vomiting, laxatives, fasting, exercise), weekly for 3 months.<br><br><i>Core:</i> Recurrent binge eating and compensatory behavior, both once a week or more for 3 months. Self-worth depends on shape and weight. Not only during Anorexia Nervosa.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Weekly binges of huge amounts eaten fast, out of control, with disgust afterward. No vomiting, fasting or other making up for it.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Binge-Eating Disorder",
+    "Bulimia Nervosa",
+    "Anorexia Nervosa",
+    "Major Depressive Disorder"
+   ],
+   "answer": "Binge-Eating Disorder",
+   "explanation": "Binges with distress, weekly for 3 months, WITHOUT regular compensation.<br><br><i>Core:</i> Recurrent binges with loss of control and marked distress, once a week or more for 3 months, without regular compensatory behavior.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "For 4 months he lies awake for hours most nights, though he goes to bed on time. By day he is tired and irritable.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Insomnia Disorder",
+    "Circadian Rhythm Sleep-Wake Disorders",
+    "Breathing-Related Sleep Disorders",
+    "Generalized Anxiety Disorder"
+   ],
+   "answer": "Insomnia Disorder",
+   "explanation": "Trouble falling or staying asleep or early waking, 3 nights a week for 3 months, despite the chance to sleep.<br><br><i>Core:</i> Dissatisfaction with sleep, with difficulty falling asleep, staying asleep, or early waking. Three nights per week or more for 3 months or more, despite enough opportunity to sleep.",
+   "tags": [
+    "deck02",
+    "chapter::Sleep_Wake_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "This past year he drinks more than he plans, failed to cut down, needs more to feel it, and missed work after drinking.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Alcohol Use Disorder",
+    "Alcohol Intoxication",
+    "Alcohol Withdrawal",
+    "Antisocial Personality Disorder"
+   ],
+   "answer": "Alcohol Use Disorder",
+   "explanation": "2 or more of 11 problems in 12 months (severity: 2-3 mild, 4-5 moderate, 6+ severe).<br><br><i>Core:</i> Problematic pattern of substance use, with two or more of 11 criteria in 12 months.",
+   "tags": [
+    "deck02",
+    "chapter::Substance_Related_and_Addictive_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Anorexia Nervosa</b>",
+   "back": "<i>Good if you named one of these:</i><br>Restriction that leads to significantly low weight, intense fear of weight gain or behavior that prevents gain, and disturbed experience of body weight or shape.<br><br>Restriction to low weight, fear of gaining, and a disturbed view of body shape or weight.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Bulimia Nervosa</b>",
+   "back": "<i>Good if you named one of these:</i><br>Recurrent binge eating and compensatory behavior, both once a week or more for 3 months. Self-worth depends on shape and weight. Not only during Anorexia Nervosa.<br><br>Binges plus compensation (vomiting, laxatives, fasting, exercise), weekly for 3 months.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Binge-Eating Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Recurrent binges with loss of control and marked distress, once a week or more for 3 months, without regular compensatory behavior.<br><br>Binges with distress, weekly for 3 months, WITHOUT regular compensation.",
+   "tags": [
+    "deck02",
+    "chapter::Feeding_and_Eating_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Insomnia Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Dissatisfaction with sleep, with difficulty falling asleep, staying asleep, or early waking. Three nights per week or more for 3 months or more, despite enough opportunity to sleep.<br><br>Trouble falling or staying asleep or early waking, 3 nights a week for 3 months, despite the chance to sleep.",
+   "tags": [
+    "deck02",
+    "chapter::Sleep_Wake_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Alcohol Use Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Problematic pattern of substance use, with two or more of 11 criteria in 12 months.<br><br>2 or more of 11 problems in 12 months (severity: 2-3 mild, 4-5 moderate, 6+ severe).",
+   "tags": [
+    "deck02",
+    "chapter::Substance_Related_and_Addictive_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Since her late teens: stormy relationships, frantic fear of being left, sudden anger, self-harm and a constant empty feeling.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Borderline Personality Disorder",
+    "Bipolar II Disorder",
+    "Histrionic Personality Disorder",
+    "PTSD"
+   ],
+   "answer": "Borderline Personality Disorder",
+   "explanation": "A lasting pattern of unstable relationships, self-image and mood, with impulsivity: 5 or more of 9.<br><br><i>Core:</i> Instability of relationships, self-image, and mood, with marked impulsivity, five or more of nine criteria.",
+   "tags": [
+    "deck02",
+    "chapter::Personality_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "Months of back pain with normal tests. He spends hours a day worrying about it and searching online, and gave up his hobbies.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Somatic Symptom Disorder",
+    "Illness Anxiety Disorder",
+    "Functional Neurological Symptom Disorder (Conversion Disorder)",
+    "Generalized Anxiety Disorder"
+   ],
+   "answer": "Somatic Symptom Disorder",
+   "explanation": "Real, distressing body symptoms PLUS excessive thoughts, feelings or behavior about them, 6 months or more.<br><br><i>Core:</i> One or more distressing body symptoms, with excessive thoughts, feelings, or behaviors about them. 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Somatic_Symptom_and_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "mc",
+   "question": "He has few body symptoms, but for a year he has been sure he has cancer. He checks his body daily and normal tests don't reassure him.<br><br><b>Which disorder fits best?</b>",
+   "choices": [
+    "Illness Anxiety Disorder",
+    "Somatic Symptom Disorder",
+    "Obsessive-Compulsive Disorder",
+    "Generalized Anxiety Disorder"
+   ],
+   "answer": "Illness Anxiety Disorder",
+   "explanation": "Preoccupation with having a serious illness, with no or mild body symptoms, 6 months or more.<br><br><i>Core:</i> Preoccupation with having or getting a serious illness, with no or minimal body symptoms and high health anxiety. 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Somatic_Symptom_and_Related_Disorders",
+    "type::picture",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Borderline Personality Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Instability of relationships, self-image, and mood, with marked impulsivity, five or more of nine criteria.<br><br>A lasting pattern of unstable relationships, self-image and mood, with impulsivity: 5 or more of 9.",
+   "tags": [
+    "deck02",
+    "chapter::Personality_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Somatic Symptom Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>One or more distressing body symptoms, with excessive thoughts, feelings, or behaviors about them. 6 months or more.<br><br>Real, distressing body symptoms PLUS excessive thoughts, feelings or behavior about them, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Somatic_Symptom_and_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  },
+  {
+   "kind": "basic",
+   "front": "Name <b>one</b> core feature of<br><b>Illness Anxiety Disorder</b>",
+   "back": "<i>Good if you named one of these:</i><br>Preoccupation with having or getting a serious illness, with no or minimal body symptoms and high health anxiety. 6 months or more.<br><br>Preoccupation with having a serious illness, with no or mild body symptoms, 6 months or more.",
+   "tags": [
+    "deck02",
+    "chapter::Somatic_Symptom_and_Related_Disorders",
+    "type::core_feature",
+    "source::game"
+   ]
+  }
+ ]
+}

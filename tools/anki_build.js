@@ -147,5 +147,90 @@ function deck01() {
   return writeDeck('deck01-the-map.json', 'DSM-5-TR Differentials::01 The map', cards);
 }
 
-const built = { 'deck01-the-map.json': deck01() };
+// ---------------- Deck 2: Core pictures I ----------------
+// The 25 most common disorders. For each: a multiple-choice card (a short picture of a person, in our own words with no
+// name hints -> which disorder? the wrong answers are its classic look-alikes) and a recall card (name ONE core
+// feature). The game's core description is the explanation on the back. `table` names the game table (for the chapter
+// tag and the core text); `name` is the answer as shown.
+const PICTURES = [
+  // mood
+  { table: 'Major Depressive Disorder', picture: 'For the last 3 weeks: low mood nearly every day, no pleasure in his hobbies, poor sleep, tired, guilty, and he can\'t concentrate.',
+    wrong: ['Persistent Depressive Disorder', 'Adjustment Disorder', 'Bipolar II Disorder'], key: '5 or more of 9 symptoms, including low mood or loss of interest, for 2 weeks or more.' },
+  { table: 'Persistent Depressive Disorder', picture: 'She has felt low most days for years, as long as she can remember: low energy and low self-esteem, never a good stretch longer than a few weeks.',
+    wrong: ['Major Depressive Disorder', 'Cyclothymic Disorder', 'Adjustment Disorder'], key: 'Low mood more days than not for 2 years or more (1 year in youth): chronic, not a 2-week episode.' },
+  { table: 'Bipolar I Disorder', picture: 'For 10 days he has slept 2 hours a night and felt great, talked nonstop, made grand plans and spent all his savings.',
+    wrong: ['Bipolar II Disorder', 'Cyclothymic Disorder', 'Attention-Deficit/Hyperactivity Disorder'], key: 'A manic episode: 1 week or more (or any length with hospitalization), with marked impairment.' },
+  { table: 'Bipolar II Disorder', picture: 'Several past depressions, plus a 5-day stretch of high energy and little sleep that friends noticed, without serious trouble at work.',
+    wrong: ['Bipolar I Disorder', 'Major Depressive Disorder', 'Cyclothymic Disorder'], key: 'A hypomanic episode (4 days or more, no marked impairment) plus a major depressive episode, and never mania.' },
+  // anxiety
+  { table: 'Generalized Anxiety Disorder', picture: 'For over a year she has worried most days about money, health, family and work. She can\'t switch it off: tense, tired, poor sleep.',
+    wrong: ['Panic Disorder', 'Illness Anxiety Disorder', 'Adjustment Disorder'], key: 'Hard-to-control worry about many things, 6 months or more, with 3 or more body or mind symptoms.' },
+  { table: 'Panic Disorder', picture: 'Several sudden surges of pounding heart and fear of dying, out of the blue. For a month he has dreaded the next one.',
+    wrong: ['Generalized Anxiety Disorder', 'Agoraphobia', 'Illness Anxiety Disorder'], key: 'Unexpected panic attacks, then 1 month or more of worry about them or a change in behavior.' },
+  { table: 'Agoraphobia', picture: 'She avoids buses, crowds and shops and won\'t leave home alone, afraid she couldn\'t get out or get help if something happened.',
+    wrong: ['Social Anxiety Disorder', 'Panic Disorder', 'Specific Phobia'], key: 'Fear in 2 or more of 5 situations because escape or help would be hard, 6 months or more.' },
+  { table: 'Social Anxiety Disorder', picture: 'He dreads speaking in class, eating in front of others and meeting new people, sure he will be judged or embarrassed. It has gone on for 2 years.',
+    wrong: ['Agoraphobia', 'Generalized Anxiety Disorder', 'Avoidant Personality Disorder'], key: 'Fear of scrutiny in social situations, 6 months or more.' },
+  { table: 'Specific Phobia', picture: 'For years she has been terrified of dogs: she crosses the street when one appears, though the danger is small.',
+    wrong: ['Agoraphobia', 'PTSD', 'Social Anxiety Disorder'], key: 'Marked fear of one object or situation, out of proportion, 6 months or more.' },
+  { table: 'Separation Anxiety Disorder', picture: 'A 7-year-old cries every school morning, fears something bad will happen to his mother, and gets stomachaches on school days.',
+    wrong: ['Social Anxiety Disorder', 'Generalized Anxiety Disorder', 'Adjustment Disorder'], key: 'Excessive fear of separation from attachment figures: 4 weeks or more in youth.' },
+  // trauma, OCD
+  { table: 'PTSD or Acute Stress Disorder', name: 'PTSD', picture: 'Since a serious car crash 4 months ago: nightmares and flashbacks, avoids driving, jumpy, feels cut off from others.',
+    wrong: ['Acute Stress Disorder', 'Adjustment Disorder', 'Specific Phobia'], key: 'A trauma, then intrusion, avoidance, mood and arousal changes for MORE than 1 month (acute stress disorder: 3 days to 1 month).' },
+  { table: 'Adjustment Disorder', picture: 'Since her divorce 6 weeks ago she is tearful, can\'t focus and has missed some work. Her sleep, appetite and interests are fine.',
+    wrong: ['Major Depressive Disorder', 'PTSD', 'Persistent Depressive Disorder'], key: 'Distress or impairment within 3 months of a stressor, when no other disorder\'s criteria are met.' },
+  { table: 'Obsessive-Compulsive Disorder', picture: 'Intrusive fears of germs; he washes his hands for 2 hours a day. He knows it is too much and hates doing it.',
+    wrong: ['Generalized Anxiety Disorder', 'Obsessive-Compulsive Personality Disorder', 'Illness Anxiety Disorder'], key: 'Obsessions and/or compulsions taking over 1 hour a day or causing impairment; they feel unwanted.' },
+  // neurodevelopmental, psychosis
+  { table: 'Attention-Deficit/Hyperactivity Disorder', picture: 'Since age 6, at home and at school: loses things, leaves tasks unfinished, blurts out answers and can\'t wait his turn.',
+    wrong: ['Oppositional Defiant Disorder', 'Autism Spectrum Disorder', 'Specific Learning Disorder'], key: 'Inattention and/or hyperactivity-impulsivity beyond age level, several symptoms before 12, in 2 or more settings.' },
+  { table: 'Autism Spectrum Disorder', picture: 'Since early childhood: little back-and-forth conversation, rare eye contact, strict routines and an intense interest in train timetables.',
+    wrong: ['Social Anxiety Disorder', 'Attention-Deficit/Hyperactivity Disorder', 'Social (Pragmatic) Communication Disorder'], key: 'Social communication deficits plus restricted, repetitive behavior or interests, from early development.' },
+  { table: 'Schizophrenia or Schizophreniform Disorder', name: 'Schizophrenia', picture: 'For 8 months: he hears voices commenting on him, believes neighbors put thoughts in his head, his speech is hard to follow, and he stopped working.',
+    wrong: ['Schizophreniform Disorder', 'Delusional Disorder', 'Bipolar I Disorder'], key: '2 or more psychotic symptoms (one of delusions, hallucinations, disorganized speech), 6 months or more in all (schizophreniform: 1 to 6 months).' },
+  { table: 'Delusional Disorder', picture: 'For a year she has been sure her coworker is poisoning her. Otherwise she works, talks and acts normally, with no hallucinations.',
+    wrong: ['Schizophrenia', 'Paranoid Personality Disorder', 'Brief Psychotic Disorder'], key: 'Delusions for 1 month or more; schizophrenia\'s criteria never met; function mostly intact.' },
+  // eating, sleep, substance
+  { table: 'Anorexia Nervosa', picture: 'Very low weight after strict dieting; terrified of gaining weight; she still sees herself as fat.',
+    wrong: ['Bulimia Nervosa', 'Avoidant/Restrictive Food Intake Disorder', 'Major Depressive Disorder'], key: 'Restriction to low weight, fear of gaining, and a disturbed view of body shape or weight.' },
+  { table: 'Bulimia Nervosa', picture: 'Normal weight. Weekly binges with loss of control, then vomiting to make up for them. Her self-worth hangs on her shape.',
+    wrong: ['Binge-Eating Disorder', 'Anorexia Nervosa', 'Borderline Personality Disorder'], key: 'Binges plus compensation (vomiting, laxatives, fasting, exercise), weekly for 3 months.' },
+  { table: 'Binge-Eating Disorder', picture: 'Weekly binges of huge amounts eaten fast, out of control, with disgust afterward. No vomiting, fasting or other making up for it.',
+    wrong: ['Bulimia Nervosa', 'Anorexia Nervosa', 'Major Depressive Disorder'], key: 'Binges with distress, weekly for 3 months, WITHOUT regular compensation.' },
+  { table: 'Insomnia Disorder', picture: 'For 4 months he lies awake for hours most nights, though he goes to bed on time. By day he is tired and irritable.',
+    wrong: ['Circadian Rhythm Sleep-Wake Disorders', 'Breathing-Related Sleep Disorders', 'Generalized Anxiety Disorder'], key: 'Trouble falling or staying asleep or early waking, 3 nights a week for 3 months, despite the chance to sleep.' },
+  { table: 'Substance Use Disorders', name: 'Alcohol Use Disorder', picture: 'This past year he drinks more than he plans, failed to cut down, needs more to feel it, and missed work after drinking.',
+    wrong: ['Alcohol Intoxication', 'Alcohol Withdrawal', 'Antisocial Personality Disorder'], key: '2 or more of 11 problems in 12 months (severity: 2-3 mild, 4-5 moderate, 6+ severe).' },
+  // personality, somatic
+  { table: 'Borderline Personality Disorder', picture: 'Since her late teens: stormy relationships, frantic fear of being left, sudden anger, self-harm and a constant empty feeling.',
+    wrong: ['Bipolar II Disorder', 'Histrionic Personality Disorder', 'PTSD'], key: 'A lasting pattern of unstable relationships, self-image and mood, with impulsivity: 5 or more of 9.' },
+  { table: 'Somatic Symptom Disorder', picture: 'Months of back pain with normal tests. He spends hours a day worrying about it and searching online, and gave up his hobbies.',
+    wrong: ['Illness Anxiety Disorder', 'Functional Neurological Symptom Disorder (Conversion Disorder)', 'Generalized Anxiety Disorder'], key: 'Real, distressing body symptoms PLUS excessive thoughts, feelings or behavior about them, 6 months or more.' },
+  { table: 'Illness Anxiety Disorder', picture: 'He has few body symptoms, but for a year he has been sure he has cancer. He checks his body daily and normal tests don\'t reassure him.',
+    wrong: ['Somatic Symptom Disorder', 'Obsessive-Compulsive Disorder', 'Generalized Anxiety Disorder'], key: 'Preoccupation with having a serious illness, with no or mild body symptoms, 6 months or more.' },
+];
+function deck02() {
+  const cards = [];
+  const groups = [PICTURES.slice(0, 4), PICTURES.slice(4, 10), PICTURES.slice(10, 13), PICTURES.slice(13, 17), PICTURES.slice(17, 22), PICTURES.slice(22)];
+  for (const g of groups) {
+    // a group of related disorders: their pictures first, then a recall card for each
+    for (const p of g) {
+      const t = TABLES.find(x => x.name === p.table);
+      if (!t) throw new Error('Deck 2: no table ' + p.table);
+      const name = p.name || p.table;
+      cards.push({ kind: 'mc', question: p.picture + '<br><br><b>Which disorder fits best?</b>', choices: [name].concat(p.wrong), answer: name,
+        explanation: p.key + '<br><br><i>Core:</i> ' + t.core,
+        tags: ['deck02', 'chapter::' + tag(t.group), 'type::picture', 'source::game'].concat(t.draft ? ['draft'] : []) });
+    }
+    for (const p of g) {
+      const t = TABLES.find(x => x.name === p.table), name = p.name || p.table;
+      cards.push({ kind: 'basic', front: 'Name <b>one</b> core feature of<br><b>' + name + '</b>', back: '<i>Good if you named one of these:</i><br>' + t.core + '<br><br>' + p.key,
+        tags: ['deck02', 'chapter::' + tag(t.group), 'type::core_feature', 'source::game'].concat(t.draft ? ['draft'] : []) });
+    }
+  }
+  return writeDeck('deck02-core-pictures.json', 'DSM-5-TR Differentials::02 Core pictures', cards);
+}
+
+const built = { 'deck01-the-map.json': deck01(), 'deck02-core-pictures.json': deck02() };
 for (const [f, n] of Object.entries(built)) console.log(f + ': ' + n + ' cards');
